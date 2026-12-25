@@ -1,0 +1,14 @@
+
+fastapi
+uvicorn[standard]
+sqlalchemy
+psycopg[binary]
+python-jose[cryptography]
+passlib[bcrypt]
+python-multipart
+stripe==12.5.1
+pytest==8.3.5
+httpx==0.28.1
+reportlab==4.2.5
+pydantic-settings
+email-validator
